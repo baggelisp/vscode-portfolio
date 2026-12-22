@@ -1,10 +1,24 @@
 [
   {
+    "id": 10,
+    "name": "75GANG",
+    "image": "/images/75gang.png",
+    "description": "Offline-first habit tracker for the 75 Hard challenge. No account, no server: everything stays on the device.",
+    "tags": [
+      "react-native",
+      "expo",
+      "typescript"
+    ],
+    "source_code": "https://github.com/baggelisp/75GANG"
+  },
+  {
     "id": 9,
     "name": "The movies application",
     "image": "https://raw.githubusercontent.com/baggelisp/The-Movies-Application/master/images/2.png",
     "description": "A movie finder application using Angular.",
-    "tags": ["angular"],
+    "tags": [
+      "angular"
+    ],
     "source_code": "https://github.com/baggelisp/The-Movies-Application",
     "demo": "https://the-movies-application.vercel.app/"
   },
@@ -13,7 +27,13 @@
     "name": "NFT Drop Page",
     "image": "/images/nft-drop.png",
     "description": "NFT Drop page for my Gradients collection",
-    "tags": ["react", "next", "thirdweb", "tailwind", "web3"],
+    "tags": [
+      "react",
+      "next",
+      "thirdweb",
+      "tailwind",
+      "web3"
+    ],
     "source_code": "https://github.com/baggelisp/NFTs-Drop-App",
     "demo": "https://gradients-nft-drops.vercel.app/"
   },
@@ -22,7 +42,13 @@
     "name": "Decentralized Messaging App",
     "image": "/images/nft-chat.png",
     "description": "A Greek Cryptocurrency Community",
-    "tags": ["react", "next", "moralis", "tailwind", "web3"],
+    "tags": [
+      "react",
+      "next",
+      "moralis",
+      "tailwind",
+      "web3"
+    ],
     "source_code": "https://github.com/baggelisp/Chat-Web3",
     "demo": "https://chat-web3.vercel.app/"
   },
@@ -31,7 +57,11 @@
     "name": "Angular Ngrx Store Pattern",
     "image": "https://raw.githubusercontent.com/baggelisp/Angular-Service-Layer-Architecture-Ngrx-Store/master/images/2.png",
     "description": "Using an NgRX Store Module in an Angular Application",
-    "tags": ["angular", "ngrx", "architecture"],
+    "tags": [
+      "angular",
+      "ngrx",
+      "architecture"
+    ],
     "source_code": "https://github.com/baggelisp/Angular-Service-Layer-Architecture-Ngrx-Store"
   },
   {
@@ -39,17 +69,22 @@
     "name": "Micro Frontends using Module Federation",
     "image": "/images/mfs.png",
     "description": "Using Module Federation in an Angular Application",
-    "tags": ["angular", "micro-frontends"],
+    "tags": [
+      "angular",
+      "micro-frontends"
+    ],
     "source_code": "https://github.com/baggelisp/Micro-Frontends-using-Module-Federation",
     "demo": "https://amazing-tesla-c93d67.netlify.app/"
   },
   {
-      "id": 7,
-      "name": "Popular Movie App",
-      "image": "https://raw.githubusercontent.com/baggelisp/Popular-Movie-App/master/images/2.png",
-      "description": "A movie finder application using Angular.",
-      "tags": ["angular"],
-      "source_code": "https://github.com/baggelisp/Popular-Movie-App",
-      "demo": "https://popular-movie-app.netlify.app/"
+    "id": 7,
+    "name": "Popular Movie App",
+    "image": "https://raw.githubusercontent.com/baggelisp/Popular-Movie-App/master/images/2.png",
+    "description": "A movie finder application using Angular.",
+    "tags": [
+      "angular"
+    ],
+    "source_code": "https://github.com/baggelisp/Popular-Movie-App",
+    "demo": "https://popular-movie-app.netlify.app/"
   }
 ]

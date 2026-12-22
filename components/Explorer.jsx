@@ -20,11 +20,11 @@ const explorerItems = [
     //   path: '/resume',
     //   icon: 'angular.svg',
     // },
-    // {
-    //     name: 'experience.scss',
-    //     path: '/experience',
-    //     icon: 'scss.svg',
-    // },
+    {
+        name: 'experience.scss',
+        path: '/experience',
+        icon: 'scss.svg',
+    },
     {
         name: 'contact.css',
         path: '/contact',

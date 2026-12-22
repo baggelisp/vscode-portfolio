@@ -13,8 +13,8 @@ export default function HomePage() {
         <div className={styles.foreground}>
           <div className={styles.content}>
             <h1 className={styles.name}>Vangelis Spathonis</h1>
-            <h6 className={styles.bio}>{`Full Stack Web Developer`}</h6>
-            <h6 className={styles.bio} style={{fontSize: '1.1em'}}>{`● Angular ● React ● React Native ● Node.js ● Python`}</h6>
+            <h6 className={styles.bio}>{`Senior Full-Stack Engineer · Co-founder & CTO @ Habulo`}</h6>
+            <h6 className={styles.bio} style={{fontSize: '1.1em'}}>{`● React ● Next.js ● Angular ● TypeScript ● .NET ● AI`}</h6>
 
             <Link href="/projects">
               <button className={styles.button}>View Work</button>
