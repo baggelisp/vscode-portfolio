@@ -70,6 +70,18 @@
       "url": "https://github.com/clauderic/dnd-kit/pull/2248"
     },
     {
+      "project": "LangChain.js",
+      "url": "https://github.com/langchain-ai/langchainjs/pull/12633"
+    },
+    {
+      "project": "assistant-ui",
+      "url": "https://github.com/assistant-ui/assistant-ui/pull/11578"
+    },
+    {
+      "project": "BlockNote",
+      "url": "https://github.com/TypeCellOS/BlockNote/pull/3573"
+    },
+    {
       "project": "CopilotKit",
       "url": "https://github.com/CopilotKit/CopilotKit/pull/8902"
     },
