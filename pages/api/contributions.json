@@ -78,6 +78,10 @@
       "url": "https://github.com/TanStack/ai/pull/2608"
     },
     {
+      "project": "TanStack Virtual",
+      "url": "https://github.com/TanStack/virtual/pull/1502"
+    },
+    {
       "project": "PostHog",
       "url": "https://github.com/PostHog/posthog-js/pull/6317"
     },
