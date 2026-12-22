@@ -1,0 +1,114 @@
+{
+  "merged": [
+    {
+      "project": "Streamdown",
+      "repo": "vercel/streamdown",
+      "number": 856,
+      "url": "https://github.com/vercel/streamdown/pull/856",
+      "description": "Vercel's Markdown renderer for streaming AI output: a failed image download no longer saves the server's error page as the image"
+    },
+    {
+      "project": "html2canvas-pro",
+      "repo": "yorickshan/html2canvas-pro",
+      "number": 267,
+      "url": "https://github.com/yorickshan/html2canvas-pro/pull/267",
+      "description": "New textOverflow option to clip text without an ellipsis"
+    },
+    {
+      "project": "Mirabase",
+      "repo": "mirabase/mirabase",
+      "number": 372,
+      "url": "https://github.com/mirabase/mirabase/pull/372",
+      "description": "-v flag that prints the version of the migration CLI"
+    },
+    {
+      "project": "Mirabase",
+      "repo": "mirabase/mirabase",
+      "number": 430,
+      "url": "https://github.com/mirabase/mirabase/pull/430",
+      "description": "Guide for connecting the MCP server to the goose AI agent"
+    },
+    {
+      "project": "OpenSlop",
+      "repo": "openslop/openslop",
+      "number": 1798,
+      "url": "https://github.com/openslop/openslop/pull/1798",
+      "description": "Playback time on audio previews in the canvas editor"
+    }
+  ],
+  "inReview": [
+    {
+      "project": "axios",
+      "url": "https://github.com/axios/axios/pull/11596"
+    },
+    {
+      "project": "React Hook Form",
+      "url": "https://github.com/react-hook-form/react-hook-form/pull/14179"
+    },
+    {
+      "project": "tRPC",
+      "url": "https://github.com/trpc/trpc/pull/8367"
+    },
+    {
+      "project": "Slate",
+      "url": "https://github.com/ianstormtaylor/slate/pull/6455"
+    },
+    {
+      "project": "Better Auth",
+      "url": "https://github.com/better-auth/better-auth/pull/13572"
+    },
+    {
+      "project": "Recharts",
+      "url": "https://github.com/recharts/recharts/pull/8689"
+    },
+    {
+      "project": "Marked",
+      "url": "https://github.com/markedjs/marked/pull/4503"
+    },
+    {
+      "project": "dnd kit",
+      "url": "https://github.com/clauderic/dnd-kit/pull/2248"
+    },
+    {
+      "project": "CopilotKit",
+      "url": "https://github.com/CopilotKit/CopilotKit/pull/8902"
+    },
+    {
+      "project": "TanStack AI",
+      "url": "https://github.com/TanStack/ai/pull/2608"
+    },
+    {
+      "project": "PostHog",
+      "url": "https://github.com/PostHog/posthog-js/pull/6317"
+    },
+    {
+      "project": "Vercel skills",
+      "url": "https://github.com/vercel-labs/skills/pull/3288"
+    },
+    {
+      "project": "NG-ZORRO",
+      "url": "https://github.com/NG-ZORRO/ng-zorro-antd/pull/10112"
+    },
+    {
+      "project": "Valibot",
+      "url": "https://github.com/open-circle/valibot/pull/1865"
+    },
+    {
+      "project": "Hono middleware",
+      "url": "https://github.com/honojs/middleware/pull/2380"
+    },
+    {
+      "project": "NativeWind",
+      "url": "https://github.com/nativewind/nativewind/pull/1911"
+    },
+    {
+      "project": "React DayPicker",
+      "url": "https://github.com/gpbl/react-day-picker/pull/3063"
+    },
+    {
+      "project": "React Number Format",
+      "url": "https://github.com/s-yadav/react-number-format/pull/904"
+    }
+  ],
+  "allUrl": "https://github.com/search?q=is%3Apr+author%3Abaggelisp+-user%3Abaggelisp&type=pullrequests"
+}

@@ -28,6 +28,7 @@ const AboutPage = () => {
         <p>● Set up a company's first micro front-end architecture, and moved products to server-side rendering for SEO and speed.</p>
         <p>● Rebuilt the registration flow of a major betting platform as a configuration-driven form system.</p>
         <p>● Integrated Stripe payments and subscription billing in a health-tech product.</p>
+        <p>● Contribute fixes to open source projects, with changes merged in Vercel's Streamdown and html2canvas-pro (<a href="/projects">see the list</a>).</p>
       </div>
 
       <div style={{marginTop: '30px'}}>
