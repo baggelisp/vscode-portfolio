@@ -1,6 +1,27 @@
 {
   "merged": [
     {
+      "project": "React Hook Form",
+      "repo": "react-hook-form/react-hook-form",
+      "number": 14179,
+      "url": "https://github.com/react-hook-form/react-hook-form/pull/14179",
+      "description": "focusName now focuses the exact field, not another one whose name starts the same way"
+    },
+    {
+      "project": "FastMCP",
+      "repo": "punkpeye/fastmcp",
+      "number": 716,
+      "url": "https://github.com/punkpeye/fastmcp/pull/716",
+      "description": "TypeScript framework for MCP servers: sign-in no longer fails when the provider sends null in optional token fields"
+    },
+    {
+      "project": "Optimus UI",
+      "repo": "openng-org/optimus-ui",
+      "number": 2530,
+      "url": "https://github.com/openng-org/optimus-ui/pull/2530",
+      "description": "Angular components: copied demo code no longer loses the method after the constructor, which affected 32 demos"
+    },
+    {
       "project": "Streamdown",
       "repo": "vercel/streamdown",
       "number": 856,
@@ -40,10 +61,6 @@
     {
       "project": "axios",
       "url": "https://github.com/axios/axios/pull/11596"
-    },
-    {
-      "project": "React Hook Form",
-      "url": "https://github.com/react-hook-form/react-hook-form/pull/14179"
     },
     {
       "project": "tRPC",
