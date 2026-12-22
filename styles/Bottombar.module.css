@@ -40,7 +40,10 @@
 
 @media screen and (max-width: 600px) {
   .bottomBar {
-    font-size: 0.6rem;
+    font-size: 0.7rem;
+  }
+  .hideOnPhone {
+    display: none;
   }
   .section {
     margin-right: 0.5rem;

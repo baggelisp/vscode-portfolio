@@ -28,11 +28,11 @@ const Bottombar = () => {
         </div>
       </div>
       <div className={styles.container}>
-      <div className={styles.section}>
+      <div className={`${styles.section} ${styles.hideOnPhone}`}>
           <AccountIcon className={styles.icon} />
           <p>Developer by Nitin Ranganath</p>
         </div>
-        <div className={styles.section}>
+        <div className={`${styles.section} ${styles.hideOnPhone}`}>
           <NextjsIcon className={styles.icon} />
           <p>Powered by Next.js</p>
         </div>

@@ -33,8 +33,19 @@
   border-left: 1px solid #1e1f29;
 }
 
+/* inline text links (project card links have their own .underline style) */
+.content p a {
+  color: var(--accent-color);
+}
+
 @media screen and (max-width: 600px) {
   .content {
-    padding: 2rem 1rem;
+    padding: 1.5rem 1rem;
+    font-size: 0.875rem;
+    line-height: 1.55;
+  }
+  .content h2 {
+    font-size: 1.2rem;
+    line-height: 1.3;
   }
 }

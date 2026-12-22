@@ -1,5 +1,30 @@
 [
   {
+    "id": 11,
+    "name": "Habulo",
+    "image": "/images/habulo.jpg",
+    "description": "Co-founder & CTO. Digital loyalty and stamp cards in Apple & Google Wallet, with offers on the lock screen and no app to install. 50+ businesses, 5,000+ customers, 40,000+ uses.",
+    "tags": [
+      "saas",
+      "wallet",
+      "loyalty",
+      "startup"
+    ],
+    "demo": "https://habulo.com/"
+  },
+  {
+    "id": 12,
+    "name": "Asteia Status",
+    "image": "/images/asteia-status.jpg",
+    "description": "Greek humour platform I founded as a teenager (2012 – 2024). 16M total visits and 500k a month at peak with no paid ads, grown through SEO and run on automation I wrote: content sourcing, scheduling and auto-publishing.",
+    "tags": [
+      "seo",
+      "automation",
+      "growth"
+    ],
+    "demo": "https://asteia-status.gr"
+  },
+  {
     "id": 10,
     "name": "75GANG",
     "image": "/images/75gang.png",
