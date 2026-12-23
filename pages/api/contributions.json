@@ -66,6 +66,10 @@
   ],
   "inReview": [
     {
+      "project": "Angular",
+      "url": "https://github.com/angular/angular/pull/72672"
+    },
+    {
       "project": "Ant Design",
       "url": "https://github.com/ant-design/ant-design/pull/60272"
     },
