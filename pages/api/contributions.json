@@ -8,6 +8,13 @@
       "description": "focusName now focuses the exact field, not another one whose name starts the same way"
     },
     {
+      "project": "assistant-ui",
+      "repo": "assistant-ui/assistant-ui",
+      "number": 11578,
+      "url": "https://github.com/assistant-ui/assistant-ui/pull/11578",
+      "description": "React components for AI chat: attachment adapters that accept */* now take every file instead of rejecting them all"
+    },
+    {
       "project": "FastMCP",
       "repo": "punkpeye/fastmcp",
       "number": 716,
@@ -89,10 +96,6 @@
     {
       "project": "LangChain.js",
       "url": "https://github.com/langchain-ai/langchainjs/pull/12633"
-    },
-    {
-      "project": "assistant-ui",
-      "url": "https://github.com/assistant-ui/assistant-ui/pull/11578"
     },
     {
       "project": "BlockNote",
